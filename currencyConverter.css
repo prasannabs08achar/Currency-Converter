@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+} 
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    margin-top: 140px;
+}
+.container{
+    background-color:blanchedalmond;
+    width: 270px; 
+    height: 300px;
+    padding: 3px;
+    /* border: 1px solid black; */
+    border-radius: 8px;
+}
+form{
+    margin-top: 25px;
+}
+form select,button,input{
+    width:95%;
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+form input{
+    border:1.5px solid black;
+    font-size: 1rem;
+    height:2rem ;
+    padding-left: 5px;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+.select-conainer img{
+    width: 22px;
+    height: 25px;
+    margin-right: 1px;
+}
+.select-conainer{
+    display: flex;
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 3px;
+}
+.dropdown i{
+    font-size: 1.5rem;
+    margin: 1 rem;
+}
+.select-conainer select{
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    width:auto ;
+}
+.msg{
+   
+    text-align: center;
+    /* color: red; */
+    margin-top: 25px;
+}
+form button{
+    background-color: black;
+    color: white;
+    height: 2rem;
+    font-size: 1rem;
+    margin-top: 25px;
+    width: 80%;
+    cursor: pointer;
+    margin-left: 28px;
+    border-radius: 8px;
+}
+.container h2{
+    text-align: center;
+}
+/* .logo{
+  
+   
+} */
